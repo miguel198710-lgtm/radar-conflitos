@@ -125,13 +125,47 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.0369,
+          38.9072
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Can a US military aircraft sale to Libya unite its rival forces?",
+        "descricao": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+        "url_fonte": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+        "categoria": "Defesa/Conflito (Al Jazeera)",
+        "data_noticia": "20/12/2026 02:47"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           53.688,
           32.4279
         ]
       },
       "properties": {
-        "titulo_evento": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-        "descricao": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers. ",
+        "titulo_evento": "Why are US servicemen leaving the military?",
+        "descricao": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+        "url_fonte": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+        "categoria": "Defesa/Conflito (Al Jazeera)",
+        "data_noticia": "20/12/2026 01:12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.688,
+          32.4279
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
+        "descricao": "Rubio&#039;s comments come as Iran warns of a &#039;greater risk&#039; to US troops if fighting resumes. ",
         "url_fonte": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
         "categoria": "Defesa/Conflito (Al Jazeera)",
         "data_noticia": "20/12/2026 00:00"
@@ -159,118 +193,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.1834,
-          21.5218
+          -95.7129,
+          37.0902
         ]
       },
       "properties": {
-        "titulo_evento": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-        "descricao": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-        "url_fonte": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 20:56"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8516,
-          31.0461
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Israel imposes sweeping movement restrictions across West Bank",
-        "descricao": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-        "url_fonte": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 20:52"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.7038,
-          40.4168
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Spain’s rail operator hit by cyberattack, compromising personal data",
-        "descricao": "Renfe hasn&#039;t confirmed how many customers have been affected but has asked website users to take precautions.",
-        "url_fonte": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 20:24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          47.5868,
-          15.5527
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-        "descricao": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-        "url_fonte": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 20:02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.4668,
-          31.5017
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Gaza family mourns mother and daughter killed in Israeli strike",
-        "descricao": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-        "url_fonte": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 17:20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          47.5868,
-          15.5527
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-        "descricao": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-        "url_fonte": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 17:19"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8516,
-          31.0461
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-        "descricao": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-        "url_fonte": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "19/12/2026 15:45"
+        "titulo_evento": "Vance calls out hecklers as he's booed at conservative conference",
+        "descricao": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025. ",
+        "url_fonte": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "categoria": "Política (BBC World)",
+        "data_noticia": "20/12/2026 04:15"
       }
     },
     {
@@ -300,11 +232,62 @@
         ]
       },
       "properties": {
-        "titulo_evento": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "descricao": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-        "url_fonte": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "categoria": "Defesa/Conflito (BBC World)",
-        "data_noticia": "19/12/2026 05:13"
+        "titulo_evento": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
+        "descricao": "\nUkraine has targeted the bridge from Russia to the annexed peninsula of Crimea for the second time in three days, the territory's Moscow-installed leader said on Sunday, reporting a barrage of more than 200 drones and missiles that brought trains to...",
+        "url_fonte": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
+        "categoria": "Defesa/Conflito (France 24)",
+        "data_noticia": "20/12/2026 06:45"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "In Kharkiv, Some People collective keeps culture alive despite war",
+        "descricao": "\nIn Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes. In 2023, the Some People collective opened the Centre for New Culture in a former Soviet factory, aiming to keep young creativ...",
+        "url_fonte": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+        "categoria": "Defesa/Conflito (France 24)",
+        "data_noticia": "20/12/2026 05:43"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7128
+        ]
+      },
+      "properties": {
+        "titulo_evento": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+        "descricao": "\nUS intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditiona...",
+        "url_fonte": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+        "categoria": "Defesa/Conflito (France 24)",
+        "data_noticia": "20/12/2026 05:19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2137,
+          46.2276
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+        "descricao": "\nIn wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and Assiya Hamza went to explore...",
+        "url_fonte": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+        "categoria": "Defesa/Conflito (France 24)",
+        "data_noticia": "19/12/2026 22:56"
       }
     },
     {
@@ -414,57 +397,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.1656,
-          48.3794
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-        "descricao": "\nMany Colombian soldiers are now fighting in Ukraine, lured by the comparatively high salaries, but also by a sense of adventure and of helping a good cause.\n",
-        "url_fonte": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
-        "categoria": "Defesa/Conflito (France 24)",
-        "data_noticia": "19/12/2026 11:10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.1656,
-          48.3794
-        ]
-      },
-      "properties": {
-        "titulo_evento": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-        "descricao": "\nAt a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.\n",
-        "url_fonte": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
-        "categoria": "Defesa/Conflito (France 24)",
-        "data_noticia": "19/12/2026 11:04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.2137,
-          46.2276
-        ]
-      },
-      "properties": {
-        "titulo_evento": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-        "descricao": "\nThe UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on ​Friday in ‌favor of terms proposed by France after negotiations wit...",
-        "url_fonte": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
-        "categoria": "Política (France 24)",
-        "data_noticia": "19/12/2026 10:54"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.2137,
           46.2276
         ]
@@ -526,23 +458,6 @@
         "url_fonte": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-xml-mrss",
         "categoria": "Defesa/Conflito (DW (Alemanha/UE))",
         "data_noticia": "19/12/2026 09:22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.7128
-        ]
-      },
-      "properties": {
-        "titulo_evento": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-        "descricao": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
-        "url_fonte": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-xml-mrss",
-        "categoria": "Defesa/Conflito (DW (Alemanha/UE))",
-        "data_noticia": "19/12/2026 03:22"
       }
     },
     {
@@ -674,45 +589,11 @@
         ]
       },
       "properties": {
-        "titulo_evento": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIB...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
+        "titulo_evento": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War - WSJ",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5\" target=\"_blank\">Exclusive | How a Bungled A...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 20:37"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.7128
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Iran War Could Usher in a New Energy World Order - The New York Times",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 20:26"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.1834,
-          21.5218
-        ]
-      },
-      "properties": {
-        "titulo_evento": "High-level military planning is underway for a potential US operation in Cuba, sources say - Scripps News",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDNtb0pPSWQxMHctSmRGdHFmRE05WkFHcWxFV1VjU0VqdTFuMlBmMTVBenBmbWpvMnhheHMzYVlleFFPal9Jb1hRZXpVR3poV0VYVHd4MXNrNks5YjZYcm4zNlpPcmQxRzNrR0hJdjhZMDdaVldfQTJLQWxCMnczME1rXzU0U29Za2ZaMVN3bHdCN05V...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDNtb0pPSWQxMHctSmRGdHFmRE05WkFHcWxFV1VjU0VqdTFuMlBmMTVBenBmbWpvMnhheHMzYVlleFFPal9Jb1hRZXpVR3poV0VYVHd4MXNrNks5YjZYcm4zNlpPcmQxRzNrR0hJdjhZMDdaVldfQTJLQWxCMnczME1rXzU0U29Za2ZaMVN3bHdCN05VbGRBczFvY19QbHQtd3RHVF9neFVJbHp0QXo4YU1uSWpRUldsMTV3cXB2MEl2ckpJNG01Rzg4WC1ONG94SFBUbGY4dHY?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 18:29"
+        "data_noticia": "20/12/2026 04:01"
       }
     },
     {
@@ -725,62 +606,11 @@
         ]
       },
       "properties": {
-        "titulo_evento": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War - Newsweek",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxONjVaUV9QRUNPa0IwTlY0cHFrVi1Ybmh1Slhldm9MY2hJdF9yZzJxTks2dklIODhkMHRxZDk0WDJZYk5GMVRSdDJaTW9oOWRXbFVrZm1tcURiLV9pbVNMVnBYanVUZUlQWEM5OUFDTnVmTjZPMnVzTW9qY3g4bVlRSXRpWXI?oc=5\" target=\"_blank...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjVaUV9QRUNPa0IwTlY0cHFrVi1Ybmh1Slhldm9MY2hJdF9yZzJxTks2dklIODhkMHRxZDk0WDJZYk5GMVRSdDJaTW9oOWRXbFVrZm1tcURiLV9pbVNMVnBYanVUZUlQWEM5OUFDTnVmTjZPMnVzTW9qY3g4bVlRSXRpWXI?oc=5",
+        "titulo_evento": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZP...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 21:12"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          53.688,
-          32.4279
-        ]
-      },
-      "properties": {
-        "titulo_evento": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNq...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 15:26"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.7128
-        ]
-      },
-      "properties": {
-        "titulo_evento": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine. - Facebook",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzFJOUUzTl9lX045V3F1SXpfNTM2a2NjXzR3VWo4VzB5YnRFdmo1MHdQT0JmVUJrZlVRSENOYzVBR1RLNTJYOGtjUzVFd2RYd1NuUmFmMUpMM2JpRTktSUdRYVI3U2hFMHI3UGpzb2lQNEhkU2thcDJLQm5wWmwzZWhZcEhuM3FjN1phdmJyd1pqY3Vs...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzFJOUUzTl9lX045V3F1SXpfNTM2a2NjXzR3VWo4VzB5YnRFdmo1MHdQT0JmVUJrZlVRSENOYzVBR1RLNTJYOGtjUzVFd2RYd1NuUmFmMUpMM2JpRTktSUdRYVI3U2hFMHI3UGpzb2lQNEhkU2thcDJLQm5wWmwzZWhZcEhuM3FjN1phdmJyd1pqY3VsVmgtZmstTlptd2lZZnEwSEtYUmRRbWlwbHl4UWM5dGJYTFpUTTFVVm9ucW5CQQ?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 22:57"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.7128
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Abreu sends out House of War and Big Handsome in $200K Gander - New York Racing Association",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUNaTXVHTGk3U2MtU3hneUtlNTNFU08yWDVmcmwyS2cyVkxLU3pySjE5b1FyZVJDTWxkYXpIdWxBZy1zR2VCcU51S0M4aWVHdV9FOEhfRDBnRlhmbzVkSUNTTHptYnhETGdaLUw2TS0yMDdTRXA3YzNlb0Jjd2NONnI1U3VSQzhQZC1qQWgzR3pFWjhF...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUNaTXVHTGk3U2MtU3hneUtlNTNFU08yWDVmcmwyS2cyVkxLU3pySjE5b1FyZVJDTWxkYXpIdWxBZy1zR2VCcU51S0M4aWVHdV9FOEhfRDBnRlhmbzVkSUNTTHptYnhETGdaLUw2TS0yMDdTRXA3YzNlb0Jjd2NONnI1U3VSQzhQZC1qQWgzR3pFWjhFRFN0SWw2bw?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 23:20"
+        "data_noticia": "20/12/2026 02:38"
       }
     },
     {
@@ -805,23 +635,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.1834,
-          21.5218
-        ]
-      },
-      "properties": {
-        "titulo_evento": "No War on Cuba! - actionnetwork.org",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbUhkNUhHSF9HMFVvUlM1V1lkdERVVlVKeGNSVDdIZVQ1ZVRrdFd4RVdoSVpFdnlCTklyX0JrODhYVklXWVJzcno3Y1I0S2I3YlQwNmplX1R6bWtra2c?oc=5\" target=\"_blank\">No War on Cuba!</a>&nbsp;&nbsp;<font color=\"#6f6f6...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbUhkNUhHSF9HMFVvUlM1V1lkdERVVlVKeGNSVDdIZVQ1ZVRrdFd4RVdoSVpFdnlCTklyX0JrODhYVklXWVJzcno3Y1I0S2I3YlQwNmplX1R6bWtra2c?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 20:06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           104.1954,
           35.8617
         ]
@@ -839,16 +652,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.3188,
-          61.524
+          53.688,
+          32.4279
         ]
       },
       "properties": {
-        "titulo_evento": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFcz...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+        "titulo_evento": "Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPY3Vsem8zeFVTemU3V1pNMHZROGJrYlg3QnVLYzA0RVRpRmtHd09uckQ0MnV2VGZweTNtRENTblQ3cm5SMVJVRDhjbmdocGtxYnNNaFhmaTdNUVZtRzlTS29vQlFqNTNLcW8xcnRlTHQxb1JVWmphVWF5bnhGTlQ1ZXZjbkJ0S3BxWnY0LVNJZWNBTzJ6...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY3Vsem8zeFVTemU3V1pNMHZROGJrYlg3QnVLYzA0RVRpRmtHd09uckQ0MnV2VGZweTNtRENTblQ3cm5SMVJVRDhjbmdocGtxYnNNaFhmaTdNUVZtRzlTS29vQlFqNTNLcW8xcnRlTHQxb1JVWmphVWF5bnhGTlQ1ZXZjbkJ0S3BxWnY0LVNJZWNBTzJ6eGIzWTU0RGRNY1IyZUtoaWgzUklmV3VzRDUtel92RTlKc3VHel9LQnF3?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 20:21"
+        "data_noticia": "20/12/2026 05:18"
       }
     },
     {
@@ -856,33 +669,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.1656,
-          48.3794
+          2.2137,
+          46.2276
         ]
       },
       "properties": {
-        "titulo_evento": "Ukraine charges man over Kyiv car bomb that killed military commander - The Guardian",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGJOeTlYeXl6OG9ZdnJQVTJnN1Z1QnhzSlpTNld5dkxXUndIdFVuRDdiQ2VZZURJR3JzcmNMbzZ0ckxHRmwyckQzZVJoM3lWQ0taQWF1NHYxOXdUUWFscThXeEUzdXJ5aDNyU25ibGF1LUVEX0swVFBsQVBud0dfWXVwak4yZjdXcUlrRDBtOEwxV2hy...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGJOeTlYeXl6OG9ZdnJQVTJnN1Z1QnhzSlpTNld5dkxXUndIdFVuRDdiQ2VZZURJR3JzcmNMbzZ0ckxHRmwyckQzZVJoM3lWQ0taQWF1NHYxOXdUUWFscThXeEUzdXJ5aDNyU25ibGF1LUVEX0swVFBsQVBud0dfWXVwak4yZjdXcUlrRDBtOEwxV2hyX0FWVTd3TGppV2l6MkhJYU9PNVJBdk9TQ2NNYXgzVjQ3dw?oc=5",
+        "titulo_evento": "In Kharkiv, Some People collective keeps culture alive despite war - France 24",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDZaVDBaTmFsdWJISEloM3BiSmp0SlUwSUF6NDgxTE5sYldXT0p6b2Q0cmwyZDlpOFJrOXNvSGEtR2RiSC1OUWRVYmN6NHFhLUxWcmt1cFFCYXdHNjh4Mk9WUEQ0ZnJyR01kb0dBcEpZenV0WFp2eFkwVkVDMEhDOU51Ny1GaFRrNThDTUwxUnVtb2VO...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDZaVDBaTmFsdWJISEloM3BiSmp0SlUwSUF6NDgxTE5sYldXT0p6b2Q0cmwyZDlpOFJrOXNvSGEtR2RiSC1OUWRVYmN6NHFhLUxWcmt1cFFCYXdHNjh4Mk9WUEQ0ZnJyR01kb0dBcEpZenV0WFp2eFkwVkVDMEhDOU51Ny1GaFRrNThDTUwxUnVtb2VORUdBVmVWdWRiTklNRG9R?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 18:33"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.0369,
-          38.9072
-        ]
-      },
-      "properties": {
-        "titulo_evento": "A hypersonic missile battery of four trailers and eight rounds that can hit targets 1,725 miles away is now fully fielded at a base in Washington state, nearly three years after the Army first said it would be, and it is still the only one the Army has - Autonocion.com",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnhDaWxxX1FWeVRfZm9Idm96MFc0ZmxyVXlFT2hSd0xKT2RQWWoteGhoUTgyWmZBOG91YXo3dDNRLTFacmZ4MC1IdXQ0c3lkS0xlb2FEVWIyS0l3cFQtWnRzemZwRllnWDFSMnU1Vy1QcEtWMkg0RE0xWTRORFVGSURzYkExejBxR2c?oc=5\" target...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnhDaWxxX1FWeVRfZm9Idm96MFc0ZmxyVXlFT2hSd0xKT2RQWWoteGhoUTgyWmZBOG91YXo3dDNRLTFacmZ4MC1IdXQ0c3lkS0xlb2FEVWIyS0l3cFQtWnRzemZwRllnWDFSMnU1Vy1QcEtWMkg0RE0xWTRORFVGSURzYkExejBxR2c?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 11:30"
+        "data_noticia": "20/12/2026 05:43"
       }
     },
     {
@@ -895,11 +691,11 @@
         ]
       },
       "properties": {
-        "titulo_evento": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZ...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+        "titulo_evento": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIB...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 12:36"
+        "data_noticia": "19/12/2026 20:37"
       }
     },
     {
@@ -907,16 +703,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          104.1954,
-          35.8617
+          -79.1834,
+          21.5218
         ]
       },
       "properties": {
-        "titulo_evento": "China issues first rules for joint military training with foreign forces - South China Morning Post",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWNkdDVYMnVEUTJvUzBQWU1KcWZjUEktTW92blJ2QVA2d3FrVlBfQS1naVNocm9Lb1p2RXFsQVF1SU1SRV9scjBNalFVXzREMmIta2hUUEdSYlV4LU94ODhqNVU1emhrRUZGVUpxTjVXbUpSbjQyaXVRaE9JbmduakJRdnd3eUNzbGxXSnp5OV9wLTNN...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWNkdDVYMnVEUTJvUzBQWU1KcWZjUEktTW92blJ2QVA2d3FrVlBfQS1naVNocm9Lb1p2RXFsQVF1SU1SRV9scjBNalFVXzREMmIta2hUUEdSYlV4LU94ODhqNVU1emhrRUZGVUpxTjVXbUpSbjQyaXVRaE9JbmduakJRdnd3eUNzbGxXSnp5OV9wLTNNR1Z2R3V2VUYzZlZqMkpaa3pPWjc3QWVpV2VFQWtBc05hclBkZG5oYdIBvAFBVV95cUxPU2JBaG13SlY3dU9UYnNPVVcyTUxzT2R5WlY0VTdjYXdYYjNqNXFoRXNsY3otMmUtajJfWTlXdXZSOVJjdzVSRXdYQml5TmVSeTRLSjFaQWRaLWlBa2xMazEtQ1pmSjlFcVF0X3BpSTc0cGNuQ0s0MHBIWXR2VnlITTNKQWRMb3FyR203YmFPUWk1YUtuSnhBalRBTXY2UFpPV21jZGpncEFKSTZ0c25pcUt6bkZoQUpnRjgwXw?oc=5",
+        "titulo_evento": "US has no justification for military intervention in Cuba: President Diaz-Canel - Anadolu Ajansı",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0hXUnI1dThwSnVNcnFWMjY3SGRtOG54eWRmM052UzZTWDNxV3MtaFZYcDlnYllQYXBCTTVVSzBaUURlWUJ6ZzFBcjM0VEEyU2hxdENDZVdhZ0xXQi1jMmlKdmtGV0xFZS1tQ1FfMFU5bFRFaWdwMjdxQlpqYnhIdi1qRE5KemZSbk9NZ3FMaVlmX0hB...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0hXUnI1dThwSnVNcnFWMjY3SGRtOG54eWRmM052UzZTWDNxV3MtaFZYcDlnYllQYXBCTTVVSzBaUURlWUJ6ZzFBcjM0VEEyU2hxdENDZVdhZ0xXQi1jMmlKdmtGV0xFZS1tQ1FfMFU5bFRFaWdwMjdxQlpqYnhIdi1qRE5KemZSbk9NZ3FMaVlmX0hBbThYcHZzNjVCajVyNk5qZEVoZFczX3VidHRzcDFQbnRQSkU?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "19/12/2026 10:29"
+        "data_noticia": "20/12/2026 03:37"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7128
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Abreu sends out House of War and Big Handsome in $200K Gander - New York Racing Association",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUNaTXVHTGk3U2MtU3hneUtlNTNFU08yWDVmcmwyS2cyVkxLU3pySjE5b1FyZVJDTWxkYXpIdWxBZy1zR2VCcU51S0M4aWVHdV9FOEhfRDBnRlhmbzVkSUNTTHptYnhETGdaLUw2TS0yMDdTRXA3YzNlb0Jjd2NONnI1U3VSQzhQZC1qQWgzR3pFWjhF...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUNaTXVHTGk3U2MtU3hneUtlNTNFU08yWDVmcmwyS2cyVkxLU3pySjE5b1FyZVJDTWxkYXpIdWxBZy1zR2VCcU51S0M4aWVHdV9FOEhfRDBnRlhmbzVkSUNTTHptYnhETGdaLUw2TS0yMDdTRXA3YzNlb0Jjd2NONnI1U3VSQzhQZC1qQWgzR3pFWjhFRFN0SWw2bw?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "19/12/2026 23:20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War - Newsweek",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxONjVaUV9QRUNPa0IwTlY0cHFrVi1Ybmh1Slhldm9MY2hJdF9yZzJxTks2dklIODhkMHRxZDk0WDJZYk5GMVRSdDJaTW9oOWRXbFVrZm1tcURiLV9pbVNMVnBYanVUZUlQWEM5OUFDTnVmTjZPMnVzTW9qY3g4bVlRSXRpWXI?oc=5\" target=\"_blank...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjVaUV9QRUNPa0IwTlY0cHFrVi1Ybmh1Slhldm9MY2hJdF9yZzJxTks2dklIODhkMHRxZDk0WDJZYk5GMVRSdDJaTW9oOWRXbFVrZm1tcURiLV9pbVNMVnBYanVUZUlQWEM5OUFDTnVmTjZPMnVzTW9qY3g4bVlRSXRpWXI?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "19/12/2026 21:12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Ukraine War, Day 1,760: Russia Behind Blast at Serbia Defense Plant — US Intelligence - EA WorldView",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0RJeHpsel9BRXNQdWE5Z3AtcTJ2Umc0eFNSYncwbzlZdDVvQldmbXJ6cFhGQUFOMS1US2lYRnVoTS1rUnBqTXlzM2phLThPZmwzalZBbGZ5SHVYRFBPYXg3SnVhR1l6b0RQZ3Z5YUtLR1dJMmVGcEtQN08wNWktX01nYnZSNXc5eWlfdFpFcVNnTHpQ...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0RJeHpsel9BRXNQdWE5Z3AtcTJ2Umc0eFNSYncwbzlZdDVvQldmbXJ6cFhGQUFOMS1US2lYRnVoTS1rUnBqTXlzM2phLThPZmwzalZBbGZ5SHVYRFBPYXg3SnVhR1l6b0RQZ3Z5YUtLR1dJMmVGcEtQN08wNWktX01nYnZSNXc5eWlfdFpFcVNnTHpQdXdDWWtHZzFxSzVlMl9zc3ZiNA?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "20/12/2026 05:55"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1834,
+          21.5218
+        ]
+      },
+      "properties": {
+        "titulo_evento": "US plans possible Cuba military action as officials fear aftermath - The Jerusalem Post",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1naVNIUXNMTDE3LUtQaW9NUE9EdURNVVNXZXZNR1F5bXctenJqQWhPWUU2bnl0TUJvQmdVM3dhNjAwOUo3R3plUXpDQlBjSGIwenJMdWVsczJDdXNONVpZ?oc=5\" target=\"_blank\">US plans possible Cuba military action as officia...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1naVNIUXNMTDE3LUtQaW9NUE9EdURNVVNXZXZNR1F5bXctenJqQWhPWUU2bnl0TUJvQmdVM3dhNjAwOUo3R3plUXpDQlBjSGIwenJMdWVsczJDdXNONVpZ?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "20/12/2026 00:51"
       }
     },
     {
@@ -958,6 +822,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          120.9605,
+          23.6978
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Why did Taiwan shift from import substitution to an export-focused economy? - Britannica",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzh3RHM0TnpnaGJJVWFkNHVmT25uWDlFSGtkMXQweVRjRXRONmFaNXcxUk9LLTNuSDJxQkNjdERjRzhMbDVmMnh3d1pIZk44SDEtd3l0TE5HWS1VaG9QR0lpQ1ZJNmZGNFZWcDlLTXFET3JnQUNpUFpDcWJtNHM0TGZqb2ZtTWROQ0ExNFR2d3M1OVRa...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzh3RHM0TnpnaGJJVWFkNHVmT25uWDlFSGtkMXQweVRjRXRONmFaNXcxUk9LLTNuSDJxQkNjdERjRzhMbDVmMnh3d1pIZk44SDEtd3l0TE5HWS1VaG9QR0lpQ1ZJNmZGNFZWcDlLTXFET3JnQUNpUFpDcWJtNHM0TGZqb2ZtTWROQ0ExNFR2d3M1OVRaZkQyS0lsdzNqbkZGQTN5SG1BdmpMMGs?oc=5",
+        "categoria": "Economia (Google News Markets)",
+        "data_noticia": "20/12/2026 01:57"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.0152,
           -9.19
         ]
@@ -975,16 +856,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.436,
-          55.3781
+          -0.1278,
+          51.5074
         ]
       },
       "properties": {
-        "titulo_evento": "Investor Focus: Bank of England Wrongfoots Markets, UK Stocks in 2027, and Why One Fund Manager Sold Nvidia - Morningstar",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmVaaVozUVlWTmt4MVRpdndUUmZ1LWJtc25zV09IdFlSS2l3OG9kMFZUUlZhdjNzcHM1ak9MbHdHRmZKUUhRZWxzUHJRQnMzLXRsQ1Bhb0dDV255TFdUNG9SbWtMcnpZem14bmVvWEphdUx5RWNhWFozUjFOSldXYzR2cVdINVhxRXhuSDZIZTdNZkNB...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmVaaVozUVlWTmt4MVRpdndUUmZ1LWJtc25zV09IdFlSS2l3OG9kMFZUUlZhdjNzcHM1ak9MbHdHRmZKUUhRZWxzUHJRQnMzLXRsQ1Bhb0dDV255TFdUNG9SbWtMcnpZem14bmVvWEphdUx5RWNhWFozUjFOSldXYzR2cVdINVhxRXhuSDZIZTdNZkNBZWJ6dDBuN2dGZjlIc3d3cWVEZ05oQ25QM2FUcUdqVXUzUXZnZFg3SC0yWWRMRDB0dEE4OUgzTmtfLXF0YThnc1R3?oc=5",
+        "titulo_evento": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (4ON5) Bond Price and Quote - London Stock Exchange",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdWlkTk5CRnYzVHIwN3JVUlBabExPVF9LUXNsdXVWT0VfTkJBNFd1LXFTeHFIaWRYcDZLbGU5akNBejZCaTBodGxUSGg3Ukd0T1V5eHNWUElNSVp5QUdlVWN2eDdRLTYwOXM0bmdkeXp3UUk4YXVpYXo1bFdoYmtkRGM2REI3WUUxMEV2Mjc4X0dkWjVw...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdWlkTk5CRnYzVHIwN3JVUlBabExPVF9LUXNsdXVWT0VfTkJBNFd1LXFTeHFIaWRYcDZLbGU5akNBejZCaTBodGxUSGg3Ukd0T1V5eHNWUElNSVp5QUdlVWN2eDdRLTYwOXM0bmdkeXp3UUk4YXVpYXo1bFdoYmtkRGM2REI3WUUxMEV2Mjc4X0dkWjVwTVFKd1R0UmhDcloxMHBfcXV5RG4?oc=5",
         "categoria": "Economia (Google News Markets)",
-        "data_noticia": "19/12/2026 08:26"
+        "data_noticia": "20/12/2026 04:46"
       }
     },
     {
@@ -992,33 +873,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.8516,
-          31.0461
+          -106.3468,
+          56.1304
         ]
       },
       "properties": {
-        "titulo_evento": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZt...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-        "categoria": "Política (Google News Markets)",
-        "data_noticia": "19/12/2026 20:42"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          53.688,
-          32.4279
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn - Iran International",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWTV6d0pIS0ZSVnhnclpOaFVyejh2Mm5oTE9wSHhZNVVRamExU2ZiUWtKUXA2Smp5ejlkVXp2dTFuTzhGaVRSeHRteExhZnp0Y2c?oc=5\" target=\"_blank\">Ending war and sanctions alone won’t revive Iran’s economy, expert...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWTV6d0pIS0ZSVnhnclpOaFVyejh2Mm5oTE9wSHhZNVVRamExU2ZiUWtKUXA2Smp5ejlkVXp2dTFuTzhGaVRSeHRteExhZnp0Y2c?oc=5",
-        "categoria": "Defesa/Conflito (Google News Markets)",
-        "data_noticia": "19/12/2026 04:33"
+        "titulo_evento": "Global X MSCI Emerging Markets Covered Call ETF (EMCC.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE12UThJRklnZVEzYmpnbUdIUEhwUmpJRDRraFpKMFZHb3FzVThCTDZNLWJqMkEwdTU5NDJ0Y1l4a0x2WWF6dHBJSjJoVG92cmIySmRqRWZlUTNJMGVNLXN0SkZDWjE?oc=5\" target=\"_blank\">Global X MSCI Emerging Markets Covered Cal...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12UThJRklnZVEzYmpnbUdIUEhwUmpJRDRraFpKMFZHb3FzVThCTDZNLWJqMkEwdTU5NDJ0Y1l4a0x2WWF6dHBJSjJoVG92cmIySmRqRWZlUTNJMGVNLXN0SkZDWjE?oc=5",
+        "categoria": "Economia (Google News Markets)",
+        "data_noticia": "19/12/2026 16:04"
       }
     }
   ]
