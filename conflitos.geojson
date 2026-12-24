@@ -11,6 +11,23 @@
         ]
       },
       "properties": {
+        "titulo_evento": "Ukraine takes out first Russian target with homegrown ballistic missile",
+        "descricao": "The announcement comes the day before the first of three holiday ceasefires.\n",
+        "url_fonte": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+        "categoria": "Defesa/Conflito (Defense News)",
+        "data_noticia": "23/12/2026 22:54"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
         "titulo_evento": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
         "descricao": "Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones. ",
         "url_fonte": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
@@ -57,23 +74,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.4074,
-          39.9042
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
-        "descricao": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
-        "url_fonte": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-        "categoria": "Defesa/Conflito (Defense News)",
-        "data_noticia": "22/12/2026 13:42"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           31.1656,
           48.3794
         ]
@@ -101,6 +101,57 @@
         "url_fonte": "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/",
         "categoria": "Defesa/Conflito (War on the Rocks)",
         "data_noticia": "23/12/2026 08:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+        "descricao": "Elon Musk&#039;s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+        "url_fonte": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+        "categoria": "Defesa/Conflito (Al Jazeera)",
+        "data_noticia": "24/12/2026 02:10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1954,
+          35.8617
+        ]
+      },
+      "properties": {
+        "titulo_evento": "US and China extend trade truce by 6 months, Trump administration says",
+        "descricao": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+        "url_fonte": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+        "categoria": "Economia (Al Jazeera)",
+        "data_noticia": "24/12/2026 00:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.688,
+          32.4279
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+        "descricao": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+        "url_fonte": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+        "categoria": "Defesa/Conflito (Al Jazeera)",
+        "data_noticia": "24/12/2026 00:00"
       }
     },
     {
@@ -164,8 +215,8 @@
         ]
       },
       "properties": {
-        "titulo_evento": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
-        "descricao": "Canada summons Moscow&#039;s ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+        "titulo_evento": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+        "descricao": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
         "url_fonte": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
         "categoria": "Defesa/Conflito (Al Jazeera)",
         "data_noticia": "23/12/2026 20:42"
@@ -193,91 +244,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          53.688,
-          32.4279
-        ]
-      },
-      "properties": {
-        "titulo_evento": "‘Toyflation’ hits Christmas gift prices in US",
-        "descricao": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-        "url_fonte": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "23/12/2026 20:01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.0369,
-          38.9072
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-        "descricao": "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
-        "url_fonte": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "23/12/2026 19:34"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8516,
-          31.0461
-        ]
-      },
-      "properties": {
-        "titulo_evento": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-        "descricao": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-        "url_fonte": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "23/12/2026 19:10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.1656,
-          48.3794
-        ]
-      },
-      "properties": {
-        "titulo_evento": "IBU ban on Russian athletes remains in place after CAS ruling",
-        "descricao": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-        "url_fonte": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "23/12/2026 18:39"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.6167,
-          -38.4161
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Argentina approves tax breaks to attract AI data centre investment",
-        "descricao": "Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.",
-        "url_fonte": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-        "categoria": "Defesa/Conflito (Al Jazeera)",
-        "data_noticia": "23/12/2026 17:36"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           31.1656,
           48.3794
         ]
@@ -288,6 +254,57 @@
         "url_fonte": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
         "categoria": "Defesa/Conflito (BBC World)",
         "data_noticia": "23/12/2026 18:43"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1954,
+          35.8617
+        ]
+      },
+      "properties": {
+        "titulo_evento": "US and China agree to extend trade truce by six months",
+        "descricao": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "url_fonte": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "categoria": "Economia (BBC World)",
+        "data_noticia": "24/12/2026 00:39"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "descricao": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. ",
+        "url_fonte": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "categoria": "Defesa/Conflito (BBC World)",
+        "data_noticia": "23/12/2026 23:54"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0152,
+          -9.19
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Peru landslide death toll jumps as rescue efforts continue",
+        "descricao": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+        "url_fonte": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+        "categoria": "Política (BBC World)",
+        "data_noticia": "24/12/2026 03:38"
       }
     },
     {
@@ -346,23 +363,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.1656,
-          48.3794
-        ]
-      },
-      "properties": {
-        "titulo_evento": "What we know about Ukraine's new ballistic missile",
-        "descricao": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-        "url_fonte": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-        "categoria": "Defesa/Conflito (BBC World)",
-        "data_noticia": "22/12/2026 20:04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           30.5238,
           50.4547
         ]
@@ -380,16 +380,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -51.9253,
-          -14.235
+          -75.0152,
+          -9.19
         ]
       },
       "properties": {
-        "titulo_evento": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-        "descricao": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-        "url_fonte": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-        "categoria": "Política (BBC World)",
-        "data_noticia": "23/12/2026 00:36"
+        "titulo_evento": "Dozens killed by El Niño-fueled heavy rain in Peru",
+        "descricao": "\nAt least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relati...",
+        "url_fonte": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+        "categoria": "Política (France 24)",
+        "data_noticia": "24/12/2026 03:31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1954,
+          35.8617
+        ]
+      },
+      "properties": {
+        "titulo_evento": "US and China extend trade truce by six months, freezing tariffs until July",
+        "descricao": "\nThe United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.\n",
+        "url_fonte": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+        "categoria": "Economia (France 24)",
+        "data_noticia": "24/12/2026 00:54"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+        "descricao": "\nA 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the tru...",
+        "url_fonte": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+        "categoria": "Defesa/Conflito (France 24)",
+        "data_noticia": "23/12/2026 23:38"
       }
     },
     {
@@ -431,6 +465,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.0369,
+          38.9072
+        ]
+      },
+      "properties": {
+        "titulo_evento": "US, China extend trade truce by six months amid AI chip tensions",
+        "descricao": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+        "url_fonte": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss",
+        "categoria": "Economia (DW (Alemanha/UE))",
+        "data_noticia": "24/12/2026 03:37"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.0152,
           -9.19
         ]
@@ -448,33 +499,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.1656,
-          48.3794
+          104.1954,
+          35.8617
         ]
       },
       "properties": {
-        "titulo_evento": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-        "descricao": "At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a \"massive strike.\"",
-        "url_fonte": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-xml-mrss",
-        "categoria": "Defesa/Conflito (DW (Alemanha/UE))",
-        "data_noticia": "23/12/2026 06:21"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.1656,
-          48.3794
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-        "descricao": "The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.",
-        "url_fonte": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-xml-mrss",
-        "categoria": "Defesa/Conflito (DW (Alemanha/UE))",
-        "data_noticia": "23/12/2026 04:04"
+        "titulo_evento": "U.S. and China Extend Trade Truce to July",
+        "descricao": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
+        "url_fonte": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+        "categoria": "Economia (NYT Business)",
+        "data_noticia": "23/12/2026 22:40"
       }
     },
     {
@@ -492,6 +526,23 @@
         "url_fonte": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
         "categoria": "Defesa/Conflito (NYT Business)",
         "data_noticia": "23/12/2026 22:02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1954,
+          35.8617
+        ]
+      },
+      "properties": {
+        "titulo_evento": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+        "descricao": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+        "url_fonte": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+        "categoria": "Economia (NYT Business)",
+        "data_noticia": "24/12/2026 01:57"
       }
     },
     {
@@ -555,6 +606,40 @@
         ]
       },
       "properties": {
+        "titulo_evento": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRU...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "24/12/2026 03:08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1834,
+          21.5218
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Pentagon deliberates Cuba military options as signs of action multiply - The Hill",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVhldXpKT0RaVVZSLXhab1dZaFhfaEhwZ0p4UVN4VUpuSWJKakNYZU9hMkxZQ2xCVjVCYzhLbXBKSmVhNGxXdFNzbXRDaVFmbHF4eHQ5Y3RTV21YSU0zQWVFdW4zR3pSRkpMaUw0UVRNdnd0bjNtUjJnbUdINGtPd2JzTHRZeGZSYTFlaVZGNNIBlAFB...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVhldXpKT0RaVVZSLXhab1dZaFhfaEhwZ0p4UVN4VUpuSWJKakNYZU9hMkxZQ2xCVjVCYzhLbXBKSmVhNGxXdFNzbXRDaVFmbHF4eHQ5Y3RTV21YSU0zQWVFdW4zR3pSRkpMaUw0UVRNdnd0bjNtUjJnbUdINGtPd2JzTHRZeGZSYTFlaVZGNNIBlAFBVV95cUxQLTBObm81Ymk1eWJTQTNKbldqSDBSWHV3cTlNWHhyQmJ3MzBpRW5aQjN1cS1JbUtjRGdnd3VveXpuc2pnd214ZHFCQXZPNVhWc05VME15eFppbVJoVHRSYTRNM3paNjFJenRVaEJza3lPSFhLLVBaQ2VNOC1jemVTdTcyeWd1dnRMeEFnc0x0d1M4RkZv?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "23/12/2026 23:21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
         "titulo_evento": "How the War in Ukraine Changed in 2026, in Seven Charts - Council on Foreign Relations",
         "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5\" targe...",
         "url_fonte": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
@@ -567,16 +652,67 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect - The Guardian",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTE9NdmgxZTN1ODNmMWJYX29hNHRDaGE2b0Zmb1JwQk5FcGhLNFMweHdNeWVNRWNvaUY5RHB4SnM5TlpZdDBzb3NVRVc3anhOQnhmeEJadE5oeWc3LXFqTFRrNTliUmhLU1JRVFpsRy11aTNPdFVzVlFwM3JEV1JBcmFPX1A4RF9UTmF2TENEN2poN2Ru...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTE9NdmgxZTN1ODNmMWJYX29hNHRDaGE2b0Zmb1JwQk5FcGhLNFMweHdNeWVNRWNvaUY5RHB4SnM5TlpZdDBzb3NVRVc3anhOQnhmeEJadE5oeWc3LXFqTFRrNTliUmhLU1JRVFpsRy11aTNPdFVzVlFwM3JEV1JBcmFPX1A4RF9UTmF2TENEN2poN2RuSmxkbUFMekR1SGlobzBodzA4SG5LWE9xRXFWR28wc0ZnMjZqRHNZVzhiOGtkZw?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "24/12/2026 02:27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Ukraine takes out first Russian target with homegrown ballistic missile - Military Times",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGVZYzB3b1p5cGViSXlZUm9UZF9HdkhQUTJrSkNWR3RwUC1EbzhiYklDSXlHTWc2ZTJma1RseVJfNzhtSkxoUDM2dnZ1RzdVTWhmM0tia2NtXzZrMW5SdzhTQ1Vub0paNlh0REwydl9LMUk0dUZfRzlxdmVrSzhkSEYwekZucTByQVQ2ZzY5ZVFmOWl5...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGVZYzB3b1p5cGViSXlZUm9UZF9HdkhQUTJrSkNWR3RwUC1EbzhiYklDSXlHTWc2ZTJma1RseVJfNzhtSkxoUDM2dnZ1RzdVTWhmM0tia2NtXzZrMW5SdzhTQ1Vub0paNlh0REwydl9LMUk0dUZfRzlxdmVrSzhkSEYwekZucTByQVQ2ZzY5ZVFmOWl5aGhaRXp3WW8ycWVFdGpsZDY4akpTME9XMktNU1MxR0w3OWZ6OV90NDE1TXJVdDgyNkpCaUY4T2Y?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "23/12/2026 22:54"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           53.688,
           32.4279
         ]
       },
       "properties": {
-        "titulo_evento": "Democrats promise new scrutiny of Iran war, starting with Hegseth - Scripps News",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWFJRTJ3Vk1adVBZNFBxVGV0NWh5MGh1V0ZrMHNVMXRHb0lkUmZJMXRjanNTWXN2WEtlQ0xVaHYtMjdXYzFkY19GZmNGZGx1WjJJMzVsaWtLMFZWSDFSRnFJQ203NUVfTGo3V0xRbWlfbHZTUWdneTVtY0l1UGd2d1hMd3ljX3RZbjRabTQwVGNoeWFP...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWFJRTJ3Vk1adVBZNFBxVGV0NWh5MGh1V0ZrMHNVMXRHb0lkUmZJMXRjanNTWXN2WEtlQ0xVaHYtMjdXYzFkY19GZmNGZGx1WjJJMzVsaWtLMFZWSDFSRnFJQ203NUVfTGo3V0xRbWlfbHZTUWdneTVtY0l1UGd2d1hMd3ljX3RZbjRabTQwVGNoeWFPaUUwckw4aS1ELW1GYy02Sm82NFgta1NrVk1R?oc=5",
+        "titulo_evento": "How Iraq’s new strongman is gaining from America’s war with Iran - The Economist",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGJyWkJkU0N6dm96a3YyWWtrdV9YbnJPMzBpMFhiTjlJWW9IMzNLT2FRQkhXUUV4U0dRdGtGZXlBSFBINHBWSzN0YmMwTTVQZE5GQ0Z5RmlHWDI4NUlheHVNZ0k1RVZEYlByeTRUSUFIOEFQQjBxQkxfNEItcFFWVUFIYkFuQ1lQZ3VWbTNyTzA3VWpN...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGJyWkJkU0N6dm96a3YyWWtrdV9YbnJPMzBpMFhiTjlJWW9IMzNLT2FRQkhXUUV4U0dRdGtGZXlBSFBINHBWSzN0YmMwTTVQZE5GQ0Z5RmlHWDI4NUlheHVNZ0k1RVZEYlByeTRUSUFIOEFQQjBxQkxfNEItcFFWVUFIYkFuQ1lQZ3VWbTNyTzA3VWpNM0REWXkzaHJ3dTNXT244TVRPN0FvSjNFQ2hHN2lPTGdDLVkxQ0RGR0tJMA?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 18:20"
+        "data_noticia": "23/12/2026 20:08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "First of three ceasefires begins in Ukraine war - The Spokesman-Review",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkpRRzFVZ1JoeEoxTzVGODFFUS1XZ0FrQlJiQmhBYU05SnNWZGpPY3ExVHZMbnlYMS1ZUWhNcUo3bjBOXzJQSkF4SENOT2d3OTVJTk90UnZpcmMzcXYzeXFYOE5xdDEybnZoRnV0YXZwLUhyXy1RZDA0SGgwd3VoMGtaVjVNX0MweGJqa0cwcTVJUHBp...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkpRRzFVZ1JoeEoxTzVGODFFUS1XZ0FrQlJiQmhBYU05SnNWZGpPY3ExVHZMbnlYMS1ZUWhNcUo3bjBOXzJQSkF4SENOT2d3OTVJTk90UnZpcmMzcXYzeXFYOE5xdDEybnZoRnV0YXZwLUhyXy1RZDA0SGgwd3VoMGtaVjVNX0MweGJqa0cwcTVJUHBpUmxaTEhB?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "24/12/2026 02:48"
       }
     },
     {
@@ -593,7 +729,7 @@
         "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2Uno5U04tTTNzTEYyZWF0OEdVdXZMZ3MwdGJibWVzMmpyUFJhVXFsWlgySTBOS08xYmxpeUZaSmR1ekMxTVRTVkpDb3NDcm9FbU9hUEZpTlVqR28?oc=5\" target=\"_blank\">BBC appeals to UN against Iran after being called 'mil...",
         "url_fonte": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2Uno5U04tTTNzTEYyZWF0OEdVdXZMZ3MwdGJibWVzMmpyUFJhVXFsWlgySTBOS08xYmxpeUZaSmR1ekMxTVRTVkpDb3NDcm9FbU9hUEZpTlVqR28?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 19:38"
+        "data_noticia": "23/12/2026 20:17"
       }
     },
     {
@@ -606,11 +742,45 @@
         ]
       },
       "properties": {
-        "titulo_evento": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRU...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+        "titulo_evento": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts - Bloomberg.com",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
         "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 21:18"
+        "data_noticia": "24/12/2026 01:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Ukraine Military Situation Report | December 23 - Hudson Institute",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmltQUxhWVhmWmVQN1ZXNEhWbzNsSExZazdxX29KS3hrMERWZWpCdXk5MEpXOWRkWlpYSmdnaUZycE1EUlRmZDZzbWtodUlxREZ6TVQ4OFdIZDJCS3FKSDRlN0xocXZTQl9SQnNlMUZBTDRNNnN3dExLQ2hZQmlUZTZIMDNoWjZ1SUZGX1BuYlJwMFhP...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmltQUxhWVhmWmVQN1ZXNEhWbzNsSExZazdxX29KS3hrMERWZWpCdXk5MEpXOWRkWlpYSmdnaUZycE1EUlRmZDZzbWtodUlxREZ6TVQ4OFdIZDJCS3FKSDRlN0xocXZTQl9SQnNlMUZBTDRNNnN3dExLQ2hZQmlUZTZIMDNoWjZ1SUZGX1BuYlJwMFhPenB1Rg?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "23/12/2026 16:31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1834,
+          21.5218
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution - WSJ",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJX...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJXQ0JCWlppbGtmZERIUXQyMnl5d0pEYTY0cmhvdE9YeE9nMFdnOXgycndGeHpvZ0ROOEE?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "24/12/2026 02:00"
       }
     },
     {
@@ -635,6 +805,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "FP-7 missile: How much of a game changer is Ukraine's new weapon? - DW.com",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2NBVjFRMnJDdHBzUGpBVGNuSUFiOFJTUkpBVlNyb0xSeUtFeEZjT0dsZXNfejgtSXBkQnZOMTlMb19vVk9OQklrSXlFMnhBUGlSYUUxLU9PbTl5RHNuUngwWXgxS2Nib1ZSWm1PdVNqdlR3QllZQkI1bWJQT2pkY0NMcFFGQldYNTl0OWgxdzZRWlVm...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2NBVjFRMnJDdHBzUGpBVGNuSUFiOFJTUkpBVlNyb0xSeUtFeEZjT0dsZXNfejgtSXBkQnZOMTlMb19vVk9OQklrSXlFMnhBUGlSYUUxLU9PbTl5RHNuUngwWXgxS2Nib1ZSWm1PdVNqdlR3QllZQkI1bWJQT2pkY0NMcFFGQldYNTl0OWgxdzZRWlVmMUtCbWxIU0IzcWow?oc=5",
+        "categoria": "Defesa/Conflito (Google News Military)",
+        "data_noticia": "23/12/2026 15:23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1656,
+          48.3794
+        ]
+      },
+      "properties": {
+        "titulo_evento": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQz...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+        "categoria": "Política (Google News Military)",
+        "data_noticia": "23/12/2026 21:51"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -95.7129,
           37.0902
         ]
@@ -652,118 +856,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.1656,
-          48.3794
+          104.1954,
+          35.8617
         ]
       },
       "properties": {
-        "titulo_evento": "Ukraine claims first successful use of its own ballistic missile - DW.com",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZ...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 13:35"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          53.688,
-          32.4279
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lD...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 20:13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8516,
-          31.0461
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Are the US and Israel shifting strategy in the war on Iran? - Al Jazeera",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 10:09"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          53.688,
-          32.4279
-        ]
-      },
-      "properties": {
-        "titulo_evento": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5\" target=\"_blank\">No immediate plan for further military action in Iran,...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 15:26"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.0369,
-          38.9072
-        ]
-      },
-      "properties": {
-        "titulo_evento": "One mystery of the Ukraine war - The Washington Post",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa3M2czVpVGFrVkc5el9lQ0JOX1d3UFVHY25Kd1BYbXMyaWNHdXVzWWpJb2IxS0Y5UGl1OEwwZkJxTTBRVGR5LXRuZzAzSWYyLWFBbUt3Q1ZEUzg3U1lVdGNUbkR5OVVJajZ5bWpaYTVGVmdrRFo1OWt6bHdlRGhpb0tHSklhc19nNWdUY1NveVJpaldK...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa3M2czVpVGFrVkc5el9lQ0JOX1d3UFVHY25Kd1BYbXMyaWNHdXVzWWpJb2IxS0Y5UGl1OEwwZkJxTTBRVGR5LXRuZzAzSWYyLWFBbUt3Q1ZEUzg3U1lVdGNUbkR5OVVJajZ5bWpaYTVGVmdrRFo1OWt6bHdlRGhpb0tHSklhc19nNWdUY1NveVJpaldKOVhjVmhmWjJyRV9xaDJPVW82d0lXZHhvUXBDNWV2LVlwVEZvQkh2NU9kMUg1UXpVZmIzREY4eHF2SzRD?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 18:20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          53.688,
-          32.4279
-        ]
-      },
-      "properties": {
-        "titulo_evento": "Democrats eye Iran war restrictions, $1.15 trillion top-line cuts in NDAA - The Hill",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE13MjVFMV9Qb05DbTdEdV90b0FfQzVXZ0VLc0tQQnU0QzByOW1LTVBPZzlJRWpQSWV3X1RlRUp4dkdaNFZsaWVrODI3Mzk2cjQtTlpkeFhoXzI2LTFIYU9UUWdlSzg4V3I3Ul9sSjR4b2pLUlhnVjdNTnZtdw?oc=5\" target=\"_blank\">Democrats e...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13MjVFMV9Qb05DbTdEdV90b0FfQzVXZ0VLc0tQQnU0QzByOW1LTVBPZzlJRWpQSWV3X1RlRUp4dkdaNFZsaWVrODI3Mzk2cjQtTlpkeFhoXzI2LTFIYU9UUWdlSzg4V3I3Ul9sSjR4b2pLUlhnVjdNTnZtdw?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 11:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.1656,
-          48.3794
-        ]
-      },
-      "properties": {
-        "titulo_evento": "FP-7 missile: How much of a game changer is Ukraine's new weapon? - DW.com",
-        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2NBVjFRMnJDdHBzUGpBVGNuSUFiOFJTUkpBVlNyb0xSeUtFeEZjT0dsZXNfejgtSXBkQnZOMTlMb19vVk9OQklrSXlFMnhBUGlSYUUxLU9PbTl5RHNuUngwWXgxS2Nib1ZSWm1PdVNqdlR3QllZQkI1bWJQT2pkY0NMcFFGQldYNTl0OWgxdzZRWlVm...",
-        "url_fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2NBVjFRMnJDdHBzUGpBVGNuSUFiOFJTUkpBVlNyb0xSeUtFeEZjT0dsZXNfejgtSXBkQnZOMTlMb19vVk9OQklrSXlFMnhBUGlSYUUxLU9PbTl5RHNuUngwWXgxS2Nib1ZSWm1PdVNqdlR3QllZQkI1bWJQT2pkY0NMcFFGQldYNTl0OWgxdzZRWlVmMUtCbWxIU0IzcWow?oc=5",
-        "categoria": "Defesa/Conflito (Google News Military)",
-        "data_noticia": "23/12/2026 12:23"
+        "titulo_evento": "US-China Trade Truce Lifts Stocks as Inflation Boosts Dollar - Global Banking & Finance Review",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGFqaGpJMWtRc0RPcFVWZDNfVlRsQ2E5TTlWYzJsQXMyRjhONDZoRVpmZVBwYnZrN1JQSHVkR2dMOTZ3ZlZQN2F4UDZxaVdtSzhKS19Wc3lZeXZNazVXTXhoTXFBUkJQcDVMbzJteHpWM0VUcktPZDYxVF9ic01fLWJWcWFpcE1Od0FFYTZrQzNWZFk?...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGFqaGpJMWtRc0RPcFVWZDNfVlRsQ2E5TTlWYzJsQXMyRjhONDZoRVpmZVBwYnZrN1JQSHVkR2dMOTZ3ZlZQN2F4UDZxaVdtSzhKS19Wc3lZeXZNazVXTXhoTXFBUkJQcDVMbzJteHpWM0VUcktPZDYxVF9ic01fLWJWcWFpcE1Od0FFYTZrQzNWZFk?oc=5",
+        "categoria": "Economia (Google News Markets)",
+        "data_noticia": "24/12/2026 02:16"
       }
     },
     {
@@ -780,7 +882,41 @@
         "descricao": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW9CMVZ4anNfWEs3ejJzUU5MMURqbHBjSUEzNmVfRV9WOWdxN0p6RHpsZDRJN0t6N2huRHlVYnhEWXFuTGJRX21ES3BQaFJtNEYxUFo5NHM5VFdxVXF4TjBSZEhyRmZFQ05qcmoxZWtCYVAyUmJva3JzY3V1ZTdoOFQ1Y1NHb0xCUWp5UmZLdF8wUXNq...",
         "url_fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW9CMVZ4anNfWEs3ejJzUU5MMURqbHBjSUEzNmVfRV9WOWdxN0p6RHpsZDRJN0t6N2huRHlVYnhEWXFuTGJRX21ES3BQaFJtNEYxUFo5NHM5VFdxVXF4TjBSZEhyRmZFQ05qcmoxZWtCYVAyUmJva3JzY3V1ZTdoOFQ1Y1NHb0xCUWp5UmZLdF8wUXNqd09sM3NNNy01bklUUjd4LXUtczRVNUpwc2h1SHBn?oc=5",
         "categoria": "Defesa/Conflito (Google News Markets)",
-        "data_noticia": "23/12/2026 20:56"
+        "data_noticia": "23/12/2026 21:16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1954,
+          35.8617
+        ]
+      },
+      "properties": {
+        "titulo_evento": "The First US-China Trade War - E-International Relations",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56MHFVakxNMVlmWXFrLXNoS3dXNTMtNER6a0pWMmdZZVdPRUNBRk95NFhMZGpNdm9zTmVXck5JcmN0S3NuS3VnQi02VnpfZTI1REZ4QWlIeERCZ1M1THRoZA?oc=5\" target=\"_blank\">The First US-China Trade War</a>&nbsp;&nbsp;<fo...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56MHFVakxNMVlmWXFrLXNoS3dXNTMtNER6a0pWMmdZZVdPRUNBRk95NFhMZGpNdm9zTmVXck5JcmN0S3NuS3VnQi02VnpfZTI1REZ4QWlIeERCZ1M1THRoZA?oc=5",
+        "categoria": "Defesa/Conflito (Google News Markets)",
+        "data_noticia": "24/12/2026 01:07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.688,
+          32.4279
+        ]
+      },
+      "properties": {
+        "titulo_evento": "Oil Prices Fall as Trump Rules Out Immediate Iran Action - Global Banking & Finance Review",
+        "descricao": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXpOZDhBaEQ5aG5HQzJkMmhqNnAwSlp1REg1eERNX09zdHRDTGdfWnNtd3ZGNnRrcVFsbFRnNkprYU9jdnlYYVJwdkJTc2x6bzNqcmhCMXd0aTB1dy1vV3p3eUlvM0JXeExPMmh1R3BVcXNETmJRSnZjeEhxSlNVZ21lUmZuMS1sUnBEOFVwbkVGRUlL...",
+        "url_fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXpOZDhBaEQ5aG5HQzJkMmhqNnAwSlp1REg1eERNX09zdHRDTGdfWnNtd3ZGNnRrcVFsbFRnNkprYU9jdnlYYVJwdkJTc2x6bzNqcmhCMXd0aTB1dy1vV3p3eUlvM0JXeExPMmh1R3BVcXNETmJRSnZjeEhxSlNVZ21lUmZuMS1sUnBEOFVwbkVGRUlLOUFN?oc=5",
+        "categoria": "Economia (Google News Markets)",
+        "data_noticia": "24/12/2026 01:56"
       }
     },
     {
